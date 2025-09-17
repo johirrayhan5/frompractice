@@ -1,0 +1,20 @@
+.wrapper{
+	width:60%;
+	margin:0 auto;
+	bordar:5px solid;
+}
+
+label{
+	font-size:20px;
+}
+
+.first_name,.last_name,.email,.password{
+	width: 90;
+	height: 25px;
+	padding:10px;
+	font-size: 18px;
+}
+.message{
+	font-size: 18px;
+	padding: 10px;
+}
